@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="226" viewBox="0 0 960 226">
+<title>Alireza Ebrahimi — Senior Software Engineer</title>
+<defs>
+<linearGradient id="bg" x2="1" y2=".25"><stop stop-color="#0b1423"/><stop offset="1" stop-color="#102946"/></linearGradient>
+<linearGradient id="wave"><stop stop-color="#42ecd3" stop-opacity="0"/><stop offset=".31" stop-color="#42ecd3"/><stop offset=".68" stop-color="#58bfff"/><stop offset="1" stop-color="#958aff"/></linearGradient>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#93b9dd" opacity=".23"/></pattern>
+</defs>
+<rect width="960" height="226" rx="18" fill="url(#bg)"/>
+<rect x="520" width="440" height="226" rx="18" fill="url(#dots)"/>
+<g fill="none" stroke="url(#wave)" stroke-width="1.45"><path d="M470 160 C610 215 632 -106 762 112 S935 -12 1020 32" opacity="0.89"/>
+<path d="M470 162 C610 210 632 -99 762 114 S935 -5 1020 36" opacity="0.87"/>
+<path d="M470 164 C610 205 632 -92 762 116 S935 2 1020 40" opacity="0.81"/>
+<path d="M470 166 C610 200 632 -85 762 118 S935 9 1020 44" opacity="0.72"/>
+<path d="M470 168 C610 195 632 -78 762 120 S935 16 1020 48" opacity="0.61"/>
+<path d="M470 170 C610 190 632 -71 762 122 S935 23 1020 52" opacity="0.50"/>
+<path d="M470 172 C610 185 632 -64 762 124 S935 30 1020 56" opacity="0.40"/>
+<path d="M470 174 C610 180 632 -57 762 126 S935 37 1020 60" opacity="0.33"/>
+<path d="M470 176 C610 175 632 -50 762 128 S935 44 1020 64" opacity="0.30"/>
+<path d="M470 178 C610 170 632 -43 762 130 S935 51 1020 68" opacity="0.31"/>
+<path d="M470 180 C610 165 632 -36 762 132 S935 58 1020 72" opacity="0.36"/>
+<path d="M470 182 C610 160 632 -29 762 134 S935 65 1020 76" opacity="0.45"/>
+<path d="M470 184 C610 155 632 -22 762 136 S935 72 1020 80" opacity="0.55"/>
+<path d="M470 186 C610 150 632 -15 762 138 S935 79 1020 84" opacity="0.66"/>
+<path d="M470 188 C610 145 632 -8 762 140 S935 86 1020 88" opacity="0.76"/>
+<path d="M470 190 C610 140 632 -1 762 142 S935 93 1020 92" opacity="0.84"/>
+<path d="M470 192 C610 135 632 6 762 144 S935 100 1020 96" opacity="0.88"/>
+<path d="M470 194 C610 130 632 13 762 146 S935 107 1020 100" opacity="0.89"/>
+<path d="M470 196 C610 125 632 20 762 148 S935 114 1020 104" opacity="0.85"/>
+<path d="M470 198 C610 120 632 27 762 150 S935 121 1020 108" opacity="0.77"/>
+<path d="M470 200 C610 115 632 34 762 152 S935 128 1020 112" opacity="0.67"/>
+<path d="M470 202 C610 110 632 41 762 154 S935 135 1020 116" opacity="0.56"/>
+<path d="M470 204 C610 105 632 48 762 156 S935 142 1020 120" opacity="0.45"/>
+<path d="M470 206 C610 100 632 55 762 158 S935 149 1020 124" opacity="0.37"/>
+<path d="M470 208 C610 95 632 62 762 160 S935 156 1020 128" opacity="0.31"/>
+<path d="M470 210 C610 90 632 69 762 162 S935 163 1020 132" opacity="0.30"/>
+<path d="M470 212 C610 85 632 76 762 164 S935 170 1020 136" opacity="0.33"/>
+<path d="M470 214 C610 80 632 83 762 166 S935 177 1020 140" opacity="0.40"/>
+<path d="M470 216 C610 75 632 90 762 168 S935 184 1020 144" opacity="0.49"/>
+<path d="M470 218 C610 70 632 97 762 170 S935 191 1020 148" opacity="0.60"/>
+<path d="M470 220 C610 65 632 104 762 172 S935 198 1020 152" opacity="0.71"/>
+<path d="M470 222 C610 60 632 111 762 174 S935 205 1020 156" opacity="0.80"/>
+<path d="M470 224 C610 55 632 118 762 176 S935 212 1020 160" opacity="0.87"/>
+<path d="M470 226 C610 50 632 125 762 178 S935 219 1020 164" opacity="0.89"/></g>
+<g font-family="Arial, Helvetica, sans-serif">
+<path d="M45 51h9l5 -12 7 24 6 -12h10" stroke="#56e4ce" stroke-width="3" stroke-linejoin="round" fill="none"/>
+<text x="96" y="57" font-family="monospace" font-size="17" letter-spacing="3.3" fill="#71e9d8">ALIOLOGY</text>
+<text x="42" y="129" font-size="57" font-weight="700" letter-spacing="-2" fill="#f3f8ff">Alireza Ebrahimi</text>
+<text x="46" y="178" font-size="27" fill="#bcd1ea">Senior Software Engineer</text>
+</g></svg>
